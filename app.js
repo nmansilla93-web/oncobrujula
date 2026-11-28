@@ -111,4 +111,20 @@
     }, { threshold: 0.35 });
     io.observe(pain);
   }
+  /* ---- Capacitación: el mensaje de WhatsApp lleva el camino y la modalidad elegidos ---- */
+  var pick = document.querySelector('[data-wa-pick]');
+  var waLink = document.querySelector('[data-wa-link]');
+  if (pick && waLink) {
+    var base = pick.getAttribute('data-wa-base') || '';
+    function updateWa() {
+      var c = pick.querySelector('input[name="camino"]:checked');
+      var m = pick.querySelector('input[name="modalidad"]:checked');
+      var msg = base;
+      if (c) msg += ' Camino: ' + c.value + '.';
+      if (m) msg += ' Modalidad: ' + m.value + '.';
+      waLink.href = 'https://wa.me/5493584380443?text=' + encodeURIComponent(msg);
+    }
+    pick.addEventListener('change', updateWa);
+    updateWa();
+  }
 })();

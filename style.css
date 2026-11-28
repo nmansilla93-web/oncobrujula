@@ -1052,3 +1052,30 @@ section[id], [id="alerta-titulo"] { scroll-margin-top: 84px; }
   .moment__chosen { display: block; }
   .tablero .moment__opt[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--white), 0 0 0 5px var(--teal-dark); }
 }
+
+/* ---- Acceso para profesionales: franja superior y botón con borde en el menú ---- */
+.pro-bar { background: var(--teal-dark); color: var(--cream); font-size: 0.9rem; text-align: center; padding: 8px 16px; }
+.pro-bar__text { margin: 0; }
+.pro-bar a { color: var(--cream); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.pro-bar a:hover { color: var(--arena); }
+.nav__pro {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 8px 16px;
+  border: 2px solid var(--teal-dark);
+  border-radius: var(--radius-full);
+  color: var(--teal-dark);
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.nav__pro:hover { background: var(--ice); color: var(--teal-deep); }
+@media (min-width: 1040px) { .nav__pro { align-self: center; margin-left: -12px; } }
+
+/* ---- Brújula: invitación discreta a reservar al final de cada momento ---- */
+.moment__reserve { display: inline-block; margin-top: 14px; color: var(--terracota); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.moment__reserve:hover { color: var(--terracota-dark); }
+
+/* ---- Aviso de que el botón abre WhatsApp ---- */
+.wa-note { margin-top: 10px; font-size: 0.88rem; color: var(--text-soft); }
+.wa-note--light { color: rgba(255, 255, 255, 0.8); }
