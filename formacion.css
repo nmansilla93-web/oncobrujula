@@ -7,3 +7,25 @@
 .kit .check-list { margin-bottom: 0; }
 .formacion-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
 .gains--programa .gains__tag { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracota); margin-bottom: 6px; }
+/* Por qué aprender conmigo: credenciales con su sentido, antes de los botones */
+.creds { margin: 32px 0 0; background: var(--white); border: 1px solid rgba(107, 133, 128, 0.3); border-radius: var(--radius-lg); max-width: 960px; padding: 22px 0 6px; }
+.creds__eyebrow { margin: 0 24px 6px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracota); }
+.creds__list { list-style: none; padding: 0; margin: 0; display: grid; }
+.creds__item { padding: 16px 24px 18px; display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: start; align-content: start; }
+.creds__item + .creds__item { border-top: 1px solid var(--line); }
+.creds__icon { grid-row: span 2; color: var(--terracota); margin-top: 2px; }
+.creds__title { margin: 0; font-family: var(--font-serif); font-size: 1.25rem; line-height: 1.25; font-weight: 600; color: var(--teal-dark); }
+.creds__text { margin: 6px 0 0; font-size: 0.95rem; line-height: 1.5; color: var(--text-soft); }
+.creds__text strong { color: var(--text); }
+.creds__text a { color: var(--teal-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+@media (min-width: 860px) {
+  .creds__list { grid-template-columns: repeat(3, 1fr); }
+  .creds__item + .creds__item { border-top: none; border-left: 1px solid var(--line); }
+}
+/* Elegir camino y modalidad antes de escribir */
+.pick { display: grid; gap: 16px; margin: 8px 0 24px; }
+@media (min-width: 760px) { .pick { grid-template-columns: 1fr 1fr; } }
+.pick__group { border: 1px solid rgba(255, 255, 255, 0.35); border-radius: var(--radius-md); padding: 14px 18px 16px; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 20px; }
+.pick__legend { padding: 0 6px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--arena); }
+.pick__opt { display: flex; align-items: center; gap: 8px; color: var(--white); cursor: pointer; }
+.pick__opt input { width: 20px; height: 20px; accent-color: var(--terracota); margin: 0; }
