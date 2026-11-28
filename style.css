@@ -1075,7 +1075,3 @@ section[id], [id="alerta-titulo"] { scroll-margin-top: 84px; }
 /* ---- Brújula: invitación discreta a reservar al final de cada momento ---- */
 .moment__reserve { display: inline-block; margin-top: 14px; color: var(--terracota); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .moment__reserve:hover { color: var(--terracota-dark); }
-
-/* ---- Aviso de que el botón abre WhatsApp ---- */
-.wa-note { margin-top: 10px; font-size: 0.88rem; color: var(--text-soft); }
-.wa-note--light { color: rgba(255, 255, 255, 0.8); }
