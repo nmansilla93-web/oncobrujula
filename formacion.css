@@ -29,3 +29,6 @@
 .pick__legend { padding: 0 6px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--arena); }
 .pick__opt { display: flex; align-items: center; gap: 8px; color: var(--white); cursor: pointer; }
 .pick__opt input { width: 20px; height: 20px; accent-color: var(--terracota); margin: 0; }
+/* Link de WhatsApp por modalidad, dentro de cada precio */
+.price__cta { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--terracota); text-decoration: underline; text-underline-offset: 3px; }
+.price__cta:hover { color: var(--terracota-dark); }
