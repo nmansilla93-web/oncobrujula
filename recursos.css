@@ -1,3 +1,4 @@
+.red-download{display:inline-flex;margin-bottom:28px}
 .recurso-grupo{margin-bottom:40px}
 .recurso-grupo__title{font-family:var(--font-sans);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sage-dark);margin:0 0 14px}
 .recurso-grid{display:grid;gap:14px}
