@@ -4,10 +4,10 @@
      (marcarlo como "evento clave" en GA4 para verlo como conversión).
    - Sin señales de Google ni personalización de anuncios: es un sitio de salud. */
 (function () {
-  var GA_ID = 'G-XXXXXXXXXX'; // ID de medición de la propiedad GA4 de oncobrujula.com.ar
+  var GA_ID = 'G-56FFVYNXRT'; // ID de medición de la propiedad GA4 de oncobrujula.com.ar
   var WA_PROPIO = '5493584380443';
 
-  if (!/^G-[A-Z0-9]+$/.test(GA_ID) || GA_ID === 'G-XXXXXXXXXX') return;
+  if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
 
   var s = document.createElement('script');
   s.async = true;
