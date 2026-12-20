@@ -32,3 +32,23 @@
 /* Link de WhatsApp por modalidad, dentro de cada precio */
 .price__cta { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--terracota); text-decoration: underline; text-underline-offset: 3px; }
 .price__cta:hover { color: var(--terracota-dark); }
+/* Guías en PDF: oferta secundaria entre el precio y las preguntas frecuentes.
+   Tarjeta blanca con borde sutil y botón con borde, para que no compita con la capacitación. */
+.section--guias { padding-top: 0; }
+.guias { display: grid; gap: 24px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px; max-width: 960px; }
+.guias__cover { margin: 0; width: 100%; max-width: 200px; }
+.guias__cover img, .guias__cover-placeholder { display: block; width: 100%; aspect-ratio: 3 / 4; border-radius: var(--radius); }
+.guias__cover img { height: auto; object-fit: cover; box-shadow: var(--shadow); }
+.guias__cover-placeholder { display: flex; flex-direction: column; justify-content: space-between; padding: 18px 16px; background: var(--cream); border: 1px solid var(--line); }
+.guias__cover-kicker { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sage-dark); }
+.guias__cover-title { font-family: var(--font-serif); font-size: 1.5rem; line-height: 1.15; font-weight: 600; color: var(--teal-dark); }
+.guias__cover-brand { font-size: 0.8rem; color: var(--text-soft); }
+.guias__title { font-size: clamp(1.35rem, 2.6vw, 1.65rem); line-height: 1.3; color: var(--teal-dark); margin-bottom: 12px; }
+.guias__title-sub { display: block; margin-top: 4px; font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sage-dark); }
+.guias__lead { font-size: 0.98rem; color: var(--text-soft); margin-bottom: 12px; max-width: 62ch; }
+.guias__summary { font-size: 0.98rem; color: var(--text); margin-bottom: 0; max-width: 62ch; }
+.guias__btn { margin-top: 20px; }
+@media (min-width: 760px) {
+  .guias { grid-template-columns: 180px 1fr; gap: 32px; align-items: center; padding: 28px 32px; }
+  .guias__cover { max-width: none; }
+}
