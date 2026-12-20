@@ -32,7 +32,6 @@
 /* Link de WhatsApp por modalidad, dentro de cada precio */
 .price__cta { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--terracota); text-decoration: underline; text-underline-offset: 3px; }
 .price__cta:hover { color: var(--terracota-dark); }
-
 /* Guías en PDF: oferta secundaria entre #precio y #faq. Menos peso que la capacitación. */
 .section--compact { padding-top: 8px; }
 .guides {
