@@ -32,3 +32,33 @@
 /* Link de WhatsApp por modalidad, dentro de cada precio */
 .price__cta { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--terracota); text-decoration: underline; text-underline-offset: 3px; }
 .price__cta:hover { color: var(--terracota-dark); }
+
+/* Guías en PDF: oferta secundaria entre #precio y #faq. Menos peso que la capacitación. */
+.section--compact { padding-top: 8px; }
+.guides {
+  display: grid;
+  gap: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--cream);
+  padding: 22px;
+}
+.guides__media { margin: 0 auto; width: 100%; max-width: 440px; }
+.guides__media img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.guides__eyebrow {
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--sage-dark); margin-bottom: 6px;
+}
+.guides__title { font-family: var(--font-serif); font-size: 1.4rem; line-height: 1.25; color: var(--teal-dark); margin-bottom: 10px; }
+.guides__lead { color: var(--text); margin-bottom: 12px; }
+.guides__list { list-style: none; padding: 0; margin: 0 0 12px; }
+.guides__list li { font-size: 0.95rem; color: var(--text-soft); padding: 8px 0; border-top: 1px solid var(--line); }
+.guides__list li:last-child { border-bottom: 1px solid var(--line); }
+.guides__list strong { color: var(--text); }
+.guides__note { font-size: 0.9rem; color: var(--text-soft); margin-bottom: 4px; }
+.guides__cta { margin-top: 12px; }
+.guides__store { font-size: 0.85rem; color: var(--text-soft); margin-top: 8px; }
+@media (min-width: 860px) {
+  .guides__media { max-width: none; }
+  .guides { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: center; gap: 36px; padding: 28px 32px; }
+}
