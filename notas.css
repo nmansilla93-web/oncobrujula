@@ -60,6 +60,8 @@
 .nota-crono div:nth-child(2) h3{color:var(--white)}
 .nota-crono p{margin:0;font-size:.98rem}
 
+.nota-body .nota-remate{border-left:5px solid var(--arena);padding:2px 0 2px 16px;margin:20px 0;font-family:var(--font-serif);font-size:1.25rem;line-height:1.35;color:var(--teal-dark)}
+
 .nota-alerta{border-left:4px solid var(--aviso);background:var(--aviso-suave);border-radius:var(--radius);padding:16px 20px;margin:28px 0}
 .nota-alerta p{color:var(--aviso);margin:0}
 
