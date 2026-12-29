@@ -20,7 +20,7 @@
 .nota-head__title{font-size:clamp(2rem,5.4vw,3rem);line-height:1.1;color:var(--teal-dark);margin:0 0 16px}
 .nota-head__lead{font-size:1.18rem;color:var(--text-soft);margin:0 0 22px}
 .nota-head__byline{display:flex;align-items:center;gap:12px;font-size:.95rem;color:var(--sage-dark)}
-.nota-head__byline img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.nota-head__byline img{flex:none;width:44px;height:44px;border-radius:50%;object-fit:cover}
 .nota-head__byline b{color:var(--text)}
 
 .nota-body{padding:44px 24px 64px}
