@@ -20,7 +20,7 @@
 .nota-head__title{font-size:clamp(2rem,5.4vw,3rem);line-height:1.1;color:var(--teal-dark);margin:0 0 16px}
 .nota-head__lead{font-size:1.18rem;color:var(--text-soft);margin:0 0 22px}
 .nota-head__byline{display:flex;align-items:center;gap:12px;font-size:.95rem;color:var(--sage-dark)}
-.nota-head__byline img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.nota-head__byline img{flex:none;width:44px;height:44px;border-radius:50%;object-fit:cover}
 .nota-head__byline b{color:var(--text)}
 
 .nota-body{padding:44px 24px 64px}
@@ -59,6 +59,8 @@
 .nota-crono div:nth-child(2){background:var(--teal-dark);color:var(--white);border-color:var(--teal-dark)}
 .nota-crono div:nth-child(2) h3{color:var(--white)}
 .nota-crono p{margin:0;font-size:.98rem}
+
+.nota-body .nota-remate{border-left:5px solid var(--arena);padding:2px 0 2px 16px;margin:20px 0;font-family:var(--font-serif);font-size:1.25rem;line-height:1.35;color:var(--teal-dark)}
 
 .nota-alerta{border-left:4px solid var(--aviso);background:var(--aviso-suave);border-radius:var(--radius);padding:16px 20px;margin:28px 0}
 .nota-alerta p{color:var(--aviso);margin:0}
