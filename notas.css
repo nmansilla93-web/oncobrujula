@@ -23,7 +23,7 @@
 .nota-head__byline img{width:44px;height:44px;border-radius:50%;object-fit:cover}
 .nota-head__byline b{color:var(--text)}
 
-.nota-body{padding:44px 0 64px}
+.nota-body{padding:44px 24px 64px}
 .nota-body h2{font-size:clamp(1.5rem,3.6vw,1.95rem);color:var(--teal-dark);margin:44px 0 14px;line-height:1.2}
 .nota-body h2:first-child{margin-top:0}
 .nota-body h3{font-family:var(--font-sans);font-size:1.05rem;font-weight:700;color:var(--text);margin:0 0 8px}
